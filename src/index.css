@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.bubble-card {
+  @apply bg-white/80 dark:bg-slate-900/80 backdrop-blur-md rounded-3xl border border-slate-200/60 dark:border-slate-800/60 shadow-xl shadow-cyan-500/5 transition-all duration-200;
+}
+
+.bubble-btn {
+  @apply inline-flex items-center justify-center font-semibold rounded-2xl px-5 py-2.5 transition-all duration-200 active:scale-95 disabled:opacity-50 disabled:pointer-events-none;
+}
+
+.bubble-btn-primary {
+  @apply bubble-btn bg-cyan-500 hover:bg-cyan-400 text-white shadow-lg shadow-cyan-500/25 dark:shadow-cyan-500/10;
+}
+
+.bubble-btn-secondary {
+  @apply bubble-btn bg-slate-100 hover:bg-slate-200 text-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 dark:text-slate-200;
+}
